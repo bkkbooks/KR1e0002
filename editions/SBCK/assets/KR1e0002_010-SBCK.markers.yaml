@@ -9,8 +9,8 @@ markers:
   - {type: punctuation, offset: 10, content: (, id: KR1e0002_SBCK_010-bkkpn1}
   - {type: 'voice:problem', offset: 10, length: 0, id: KR1e0002_SBCK_010-bkkvprob1, source: parens, bucket: front, code: unmatched-open, message: unmatched '(' at offset 10}
   - {type: punctuation, offset: 23, content: /, id: KR1e0002_SBCK_010-bkkpn2}
+  - {type: punctuation, offset: 36, content: ), id: KR1e0002_SBCK_010-bkkpn1}
   body:
-  - {type: punctuation, offset: 0, content: ), id: KR1e0002_SBCK_010-bkkpn1}
   - {type: 'kr:newline', offset: 0, content: '
 
       ', id: KR1e0002_SBCK_010-bkkkrnewl1}
@@ -2758,4 +2758,4 @@ markers:
 
       ', id: KR1e0002_SBCK_010-bkkp1}
   back: []
-hash: sha256:5606d0037c61cb728cc9f5ce6c0f3c94dec16c5903e41205e3c5a9f6c3596b73
+hash: sha256:b8d1d6931136bc7e7b6c1728aae8ad99c0c1007b99a2d3a9a371eb08911394d2

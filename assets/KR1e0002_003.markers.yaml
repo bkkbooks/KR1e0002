@@ -12,8 +12,8 @@ markers:
   - {type: punctuation, offset: 18, content: /, id: KR1e0002_krp_003-bkkpn2}
   - {type: substitution, offset: 18, original: 姜, replacement: 薑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16998}}
   - {type: substitution, offset: 19, original: 謚, replacement: 諡, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20215}}
+  - {type: punctuation, offset: 27, content: ), id: KR1e0002_krp_003-bkkpn1}
   body:
-  - {type: punctuation, offset: 0, content: ), id: KR1e0002_krp_003-bkkpn1}
   - {type: 'kr:newline', offset: 0, content: '
 
       ', id: KR1e0002_krp_003-bkkkrnewl1}
@@ -5281,4 +5281,4 @@ markers:
 
       ', id: KR1e0002_krp_003-bkkkrnewl570}
   back: []
-hash: sha256:ede04aed4f5b05c669c0285e8b45cb6d5441986698d40e29515af8bd72f49d47
+hash: sha256:74a65d9246afc08521274dbc5d651300de5bb84b53b353860a2c6506ed893b9b
